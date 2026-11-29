@@ -24,3 +24,7 @@ Un **decibel (dB)** no es una unidad absoluta como los voltios o los grados, sin
 1. **Escalar a unidades físicas:** Convertir los milivoltios leídos a grados Celsius dividiendo entre `10.0` (usando `float` y no división entera para no perder decimales).
 2. **Filtrar con media móvil:** Promediar las últimas $N$ muestras ($y[n] = \frac{1}{N}\sum_{k=0}^{N-1} x[n-k]$) para limpiar la señal y suavizar datos atípicos o ruido. Con $N = 10$ muestras y $f_s = 10\text{ Hz}$ ($T_s = 0,1\text{ s}$), se promedia el último segundo y el tiempo de respuesta es $N \times T_s = 1\text{ s}$. Un $N$ mayor suaviza más pero vuelve más lento el sistema; un $N$ menor responde rápido pero deja pasar más ruido.
 3. **Decidir con histéresis:** Usar **dos umbrales** en lugar de uno solo (por ejemplo, encender a $28\,^\circ\text{C}$ y apagar a $26\,^\circ\text{C}$) para que pequeñas oscilaciones cerca del límite no hagan que la salida (como un LED o alarma) parpadee sin parar.
+
+
+### Declaracion de IA
+En el siguiente documento se declara el uso de IA para la explicación de conceptos, para la redacción de conceptos y guia de resumen en estructuración.
